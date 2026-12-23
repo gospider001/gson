@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac
-	github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
+	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66
 	github.com/json-iterator/go v1.1.12
 	github.com/tidwall/gjson v1.22.1
 	github.com/tidwall/sjson v1.2.12
