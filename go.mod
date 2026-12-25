@@ -23,7 +23,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/tidwall/match v1.2.2 // indirect
-	github.com/tidwall/pretty v1.3.2 // indirect
+	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/zeebo/xxh3 v1.2.1 // indirect
 	golang.org/x/image v0.49.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
