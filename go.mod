@@ -6,7 +6,7 @@ require (
 	github.com/gospider007/kinds v0.0.0-20260824054539-a612e386b5ac
 	github.com/gospider007/tools v0.0.0-20261223055615-b40152754f66
 	github.com/json-iterator/go v1.1.12
-	github.com/tidwall/gjson v1.22.1
+	github.com/tidwall/gjson v1.22.2
 	github.com/tidwall/sjson v1.2.12
 	go.mongodb.org/mongo-driver/v2 v2.11.0
 )
@@ -22,7 +22,7 @@ require (
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
-	github.com/tidwall/match v1.2.2 // indirect
+	github.com/tidwall/match v1.2.3 // indirect
 	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/zeebo/xxh3 v1.2.1 // indirect
 	golang.org/x/image v0.49.0 // indirect
